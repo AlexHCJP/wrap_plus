@@ -1,0 +1,36 @@
+name: wrap_plus
+description: >-
+  A drop-in Flutter Wrap with maxLines and an overflow widget (like "+3" or
+  "...") that always stays visible at the end of the last line.
+version: 1.0.0
+
+homepage: https://github.com/AlexHCJP/wrap_plus
+repository: https://github.com/AlexHCJP/wrap_plus
+issue_tracker: https://github.com/AlexHCJP/wrap_plus/issues
+
+topics:
+  - wrap
+  - layout
+  - widget
+  - chips
+
+platforms:
+  android:
+  ios:
+  linux:
+  macos:
+  web:
+  windows:
+
+environment:
+  sdk: ^3.8.0
+  flutter: ">=3.32.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
