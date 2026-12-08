@@ -13,20 +13,20 @@
   <a href="https://pub.dev/packages/wrap_plus">
     <img src="https://img.shields.io/pub/dm/wrap_plus?style=flat&color=blue&logo=dart&label=Downloads" alt="Pub Monthly Downloads" />
   </a>
-  <a href="https://github.com/AlexHCJP/wrap_plus">
-    <img src="https://img.shields.io/github/stars/AlexHCJP/wrap_plus?style=flat&logo=github&colorB=deeppink&label=Stars" alt="Star on Github" />
+  <a href="https://github.com/bangertstudio-kz/wrap_plus">
+    <img src="https://img.shields.io/github/stars/bangertstudio-kz/wrap_plus?style=flat&logo=github&colorB=deeppink&label=Stars" alt="Star on Github" />
   </a>
-  <a href="https://github.com/AlexHCJP/wrap_plus/issues">
-    <img src="https://img.shields.io/github/issues/AlexHCJP/wrap_plus?label=Issues&logo=github&color=purple" alt="Issues" />
+  <a href="https://github.com/bangertstudio-kz/wrap_plus/issues">
+    <img src="https://img.shields.io/github/issues/bangertstudio-kz/wrap_plus?label=Issues&logo=github&color=purple" alt="Issues" />
   </a>
-  <a href="https://github.com/AlexHCJP/wrap_plus/actions/workflows/checkout.yml">
-    <img src="https://github.com/AlexHCJP/wrap_plus/actions/workflows/checkout.yml/badge.svg" alt="Build Status" />
+  <a href="https://github.com/bangertstudio-kz/wrap_plus/actions/workflows/checkout.yml">
+    <img src="https://github.com/bangertstudio-kz/wrap_plus/actions/workflows/checkout.yml/badge.svg" alt="Build Status" />
   </a>
   <a href="https://codecov.io/gh/AlexHCJP/wrap_plus">
     <img src="https://img.shields.io/codecov/c/github/AlexHCJP/wrap_plus?label=Coverage&logo=codecov" alt="Coverage" />
   </a>
-  <a href="https://github.com/AlexHCJP/wrap_plus/blob/HEAD/LICENSE">
-    <img src="https://img.shields.io/github/license/AlexHCJP/wrap_plus?label=License&color=red&logo=Leanpub" alt="License" />
+  <a href="https://github.com/bangertstudio-kz/wrap_plus/blob/HEAD/LICENSE">
+    <img src="https://img.shields.io/github/license/bangertstudio-kz/wrap_plus?label=License&color=red&logo=Leanpub" alt="License" />
   </a>
   <a href="https://pub.dev/packages/wrap_plus">
     <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS%20%7C%20Web%20%7C%20macOS%20%7C%20Windows%20%7C%20Linux-blue.svg?logo=flutter" alt="Platform" />
